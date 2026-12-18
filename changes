@@ -1,0 +1,10 @@
+v1.0:
+  - Initial release: a gui-v2 page for Tailscale, under Settings > Integrations > UI Plugins >
+      Tailscale (gui-v2 plugin, English and French)
+  - Shows and edits the D-Bus values of kwindrem's TailscaleGX, as its GUI v1 page does: on/off,
+      status, login QR code, host name, addresses, tailnet, key expiry, active connections,
+      log out, client version and update, automatic updates, exit node, custom arguments,
+      login server, auth key
+  - Asks before turning Tailscale off, logging out or updating the client
+  - Requires TailscaleGX installed (packageDependencies); does not change it
+  - gui-v2 1.3.22 to 1.4.2 (Venus OS v3.85, v3.86); tested on Venus OS v3.86
